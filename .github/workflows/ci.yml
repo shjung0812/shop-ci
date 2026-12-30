@@ -10,7 +10,7 @@ name: CI
 on:
   pull_request:
   push:
-    branches:[main]
+    branches: [main]
 
 permissions:
   contents: read  # 저장소의 코드를 읽기만 합니다
