@@ -83,6 +83,6 @@ def client(shop_db: sqlite3.Connection) -> Iterator[TestClient]:
 def hong(client: TestClient) -> dict[str, str]:
     """hong 으로 로그인해 요청에 넣을 헤더를 만듭니다."""
     response = client.post("/login", json={"login_id": "hong", "password": "hong1234"})
-    return {"Authorization": f"Bearer{response.json()['token']}"}
+    return {"Authorization": f"Bearer {response.json()['token']}"}
 
     pass
